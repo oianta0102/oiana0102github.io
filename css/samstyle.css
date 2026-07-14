@@ -92,7 +92,6 @@ footer{
 
 h2{
     font-weight: bold;
-
 }
 
 .mainimg{
@@ -231,6 +230,7 @@ h1, h2, h3,p{
 .profile-text{
     font-size: 16px;
     font-weight: normal;
+    background: none;
 }
 
 .workbox{
